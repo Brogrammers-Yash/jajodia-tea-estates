@@ -1,0 +1,10 @@
+
+{
+    "rewrites": [
+      {
+        "source": "/api/(.*)",
+        "destination": "https://jajodia-tea-api.vercel.app/api/$1"
+      }
+    ]
+  }
+  
